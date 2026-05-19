@@ -1,0 +1,26 @@
+.cuadro {
+    width: 200px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    color: white;
+    border-radius: 10px;
+    margin: 10px;
+    text-align: center;
+}
+
+.ejercicio1 {
+    background-color: #b00eb0;
+    cursor: pointer;
+}
+
+.ejercicio2 {
+    background-color: #8bc820;
+    cursor: pointer;
+}
+
+body {
+    background-color: #f0f0f0;
+}
